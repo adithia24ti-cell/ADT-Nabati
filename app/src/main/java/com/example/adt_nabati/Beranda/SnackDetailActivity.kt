@@ -1,5 +1,6 @@
 package com.example.adt_nabati.Beranda
 
+import android.content.Intent
 import android.os.Bundle
 import android.speech.tts.TextToSpeech
 import android.util.Log
@@ -106,6 +107,14 @@ class SnackDetailActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 tts.speak(teksInfoGizi, TextToSpeech.QUEUE_FLUSH, null, "info_gizi")
                 Log.e("TTS", "Mulai membacakan info gizi $nama")
             }
+        }
+
+        // Buka halaman QR Code produk ini, nama dikirim untuk dicari ID-nya
+        binding.btnQr.setOnClickListener {
+            Log.e("QR Produk", "Buka QR Code produk $nama")
+            val intent = Intent(this, QrProdukActivity::class.java)
+            intent.putExtra("nama", nama)
+            startActivity(intent)
         }
 
         // Konfirmasi sebelum mencatat konsumsi

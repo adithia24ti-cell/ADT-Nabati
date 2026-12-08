@@ -86,6 +86,13 @@ class BerandaFragment : Fragment() {
             bukaBatasHarian(2)
         }
 
+        // Buka pemindai QR Code, hasilnya membuka detail produk
+        binding.btnScanQr.setOnClickListener {
+            Log.e("Scan QR", "Buka ScanQrActivity dari Beranda")
+            val intent = Intent(requireContext(), ScanQrActivity::class.java)
+            startActivity(intent)
+        }
+
         // Buka daftar semua produk di KatalogActivity
         binding.btnKatalog.setOnClickListener {
             val intent = Intent(requireContext(), KatalogActivity::class.java)

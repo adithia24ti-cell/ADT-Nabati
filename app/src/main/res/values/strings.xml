@@ -293,4 +293,19 @@
     <string name="onboard_catat_desc">Tekan Catat Konsumsi di halaman detail produk setiap kali kamu ngemil.</string>
     <string name="onboard_batas_judul">Pantau Batas Harian</string>
     <string name="onboard_batas_desc">Bandingkan gula, natrium, dan lemak tiap bungkus dengan batas Kemenkes: gula 50 g, natrium 2.000 mg, lemak 67 g.</string>
+
+    <!-- QR Code produk -->
+    <string name="btn_qr_produk">Tampilkan QR Produk</string>
+    <string name="btn_scan_qr">Scan QR Produk</string>
+    <string name="title_qr_produk">QR Produk</string>
+    <string name="title_scan_qr">Scan QR Produk</string>
+    <string name="label_id_produk">ID Produk</string>
+    <string name="fmt_id_produk">ID: %1$s</string>
+    <string name="petunjuk_qr">Tunjukkan QR ini ke menu Scan QR Produk di Beranda untuk membuka detail produk.</string>
+    <string name="desc_qr_produk">QR Code produk</string>
+    <string name="scan_petunjuk">Arahkan ke QR Code produk Nabati</string>
+    <string name="fmt_scan_hasil">Terbaca: %1$s</string>
+    <string name="scan_bukan_produk">QR ini bukan produk ADT-Nabati</string>
+    <string name="toast_izin_kamera">Izin kamera diperlukan</string>
+    <string name="toast_qr_gagal">QR Code gagal dibuat</string>
 </resources>

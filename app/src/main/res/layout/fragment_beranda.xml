@@ -181,6 +181,21 @@
                 android:layout_marginTop="8dp"
                 android:nestedScrollingEnabled="false" />
 
+            <!-- Tombol membuka pemindai QR Code produk -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnScanQr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/btn_scan_qr"
+                android:textColor="@color/tinta"
+                android:fontFamily="@font/jakarta_bold"
+                android:backgroundTint="@color/kuning_nabati"
+                app:icon="@drawable/ic_scan_qr"
+                app:iconTint="@color/tinta"
+                app:iconGravity="textStart"
+                app:cornerRadius="20dp" />
+
             <!-- Tombol ke halaman Katalog Produk -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnKatalog"

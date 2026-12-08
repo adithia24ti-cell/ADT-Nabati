@@ -2,6 +2,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Kamera dipakai untuk memindai QR, aplikasi tetap bisa dipasang di perangkat tanpa kamera -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-permission android:name="android.permission.CAMERA" />
     <!-- Agar mesin Text-to-Speech terdeteksi pada targetSdk 30 ke atas -->
     <queries>
         <intent>
@@ -56,6 +61,12 @@
             android:name=".Beranda.KatalogActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Beranda.QrProdukActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Beranda.ScanQrActivity"
+            android:exported="false" />
         <activity
             android:name=".Beranda.BatasHarianActivity"
             android:exported="false"

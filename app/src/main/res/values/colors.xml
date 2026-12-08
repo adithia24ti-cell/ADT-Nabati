@@ -11,4 +11,6 @@
     <color name="tinta">#2B2320</color>
     <color name="hijau_aman">#2E9E5B</color>
     <color name="oranye_waspada">#F28C1B</color>
+    <!-- Latar teks hasil di atas pratinjau kamera -->
+    <color name="tinta_transparan">#CC2B2320</color>
 </resources>

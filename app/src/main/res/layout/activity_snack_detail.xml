@@ -286,6 +286,21 @@
                 app:iconTint="@color/white"
                 app:iconGravity="textStart" />
 
+            <!-- Tombol membuka QR Code produk ini -->
+            <Button
+                android:id="@+id/btnQr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:paddingVertical="12dp"
+                android:text="@string/btn_qr_produk"
+                android:textColor="@color/tinta"
+                android:fontFamily="@font/jakarta_bold"
+                android:backgroundTint="@color/kuning_nabati"
+                app:icon="@drawable/ic_qr_code"
+                app:iconTint="@color/tinta"
+                app:iconGravity="textStart" />
+
             <Button
                 android:id="@+id/btnCatat"
                 android:layout_width="match_parent"
